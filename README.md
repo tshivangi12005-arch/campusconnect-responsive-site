@@ -2,7 +2,7 @@
 
 A responsive, Gen Z–styled campus events and opportunities website built with HTML, CSS and a little vanilla JavaScript.
 
-**Live demo:** [https://tshivangi12005-arch.github.io/campusconnect-responsive-site/](url)
+**Live demo:** https://tshivangi12005-arch.github.io/campusconnect-responsive-site/
 
 ## Features
 - Fully responsive layout (mobile, tablet, desktop)
