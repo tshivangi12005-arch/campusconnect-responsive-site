@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CampusConnect: discover campus events, hackathons, workshops and internships in one place.">
+  <title>CampusConnect | Your campus, your vibe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="#home" class="logo"><span class="logo-dot">✦</span> CampusConnect</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#home">Home</a>
+      <a href="#events">Events</a>
+      <a href="#opportunities">Opportunities</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="pill">🔥 Your campus, your vibe</p>
+        <h1>Discover what's <span class="hl hl-lime">happening</span> on campus</h1>
+        <p class="lead">Hackathons, workshops, fests and internships. All in one place, zero FOMO.</p>
+        <div class="btn-row">
+          <a href="#events" class="btn btn-pink">Explore Events →</a>
+          <a href="#opportunities" class="btn btn-white">See Opportunities</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sticker s1">🚀 Hackathon<br><small>48 hrs · Jan 18</small></div>
+        <div class="sticker s2">🎤 Open Mic<br><small>Fri · 6 PM</small></div>
+        <div class="sticker s3">💼 Internship<br><small>Applications open</small></div>
+        <div class="blob"></div>
+      </div>
+    </section>
+
+    <div class="marquee-wrap" aria-hidden="true">
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>HACKATHONS ✦ WORKSHOPS ✦ FESTS ✦ INTERNSHIPS ✦ CLUBS ✦ COMPETITIONS ✦</span>
+      <span>HACKATHONS ✦ WORKSHOPS ✦ FESTS ✦ INTERNSHIPS ✦ CLUBS ✦ COMPETITIONS ✦</span>
+    </div>
+  </div>
+</div>
+
+    <section class="section" id="events">
+      <div class="section-heading">
+        <div>
+          <p class="pill pill-purple">Don't miss out</p>
+          <h2>Upcoming Events</h2>
+        </div>
+        <div class="chips" role="group" aria-label="Filter events">
+          <button class="chip active" data-filter="all">All</button>
+          <button class="chip" data-filter="tech">Tech</button>
+          <button class="chip" data-filter="learn">Learning</button>
+          <button class="chip" data-filter="fun">Fun</button>
+        </div>
+      </div>
+
+      <div class="event-grid">
+        <article class="card c-lime" data-cat="tech">
+          <div class="card-emoji">💻</div>
+          <span class="tag">Tech</span>
+          <h3>Campus Hackathon 2027</h3>
+          <p>Team up, build something wild and win prizes.</p>
+          <p class="meta">📅 Jan 18 · 📍 Main Auditorium</p>
+          <button class="btn btn-black btn-sm">Register</button>
+        </article>
+
+        <article class="card c-pink" data-cat="learn">
+          <div class="card-emoji">🎯</div>
+          <span class="tag">Learning</span>
+          <h3>Career Development Workshop</h3>
+          <p>Resume glow-up, interview prep and LinkedIn tips.</p>
+          <p class="meta">📅 Jan 24 · 📍 Seminar Hall</p>
+          <button class="btn btn-black btn-sm">Register</button>
+        </article>
+
+        <article class="card c-yellow" data-cat="fun">
+          <div class="card-emoji">🎤</div>
+          <span class="tag">Fun</span>
+          <h3>Open Mic Night</h3>
+          <p>Sing, rap, stand-up or just vibe in the crowd.</p>
+          <p class="meta">📅 Jan 30 · 📍 Open Amphitheatre</p>
+          <button class="btn btn-black btn-sm">Register</button>
+        </article>
+
+        <article class="card c-purple" data-cat="tech">
+          <div class="card-emoji">🤖</div>
+          <span class="tag">Tech</span>
+          <h3>AI &amp; Cyber Talk</h3>
+          <p>Industry folks share how to break into tech.</p>
+          <p class="meta">📅 Feb 2 · 📍 Innovation Centre</p>
+          <button class="btn btn-black btn-sm">Register</button>
+        </article>
+
+        <article class="card c-lime" data-cat="learn">
+          <div class="card-emoji">🧠</div>
+          <span class="tag">Learning</span>
+          <h3>Git &amp; GitHub Bootcamp</h3>
+          <p>Hands-on session. Ship your first repo.</p>
+          <p class="meta">📅 Feb 8 · 📍 Computer Lab 2</p>
+          <button class="btn btn-black btn-sm">Register</button>
+        </article>
+
+        <article class="card c-pink" data-cat="fun">
+          <div class="card-emoji">🎨</div>
+          <span class="tag">Fun</span>
+          <h3>Techno-Cultural Fest</h3>
+          <p>Music, games, food stalls and good energy.</p>
+          <p class="meta">📅 Feb 14 · 📍 Campus Ground</p>
+          <button class="btn btn-black btn-sm">Register</button>
+        </article>
+      </div>
+      <p class="toast" id="toast" role="status"></p>
+    </section>
+
+    <section class="section" id="opportunities">
+      <div class="section-heading">
+        <div>
+          <p class="pill pill-pink">Level up</p>
+          <h2>Opportunities Beyond the Classroom</h2>
+        </div>
+      </div>
+      <div class="opp-grid">
+        <div class="opp o1"><h3>🧑‍💻 Internships</h3><p>Curated openings from startups and companies hiring students.</p></div>
+        <div class="opp o2"><h3>🏆 Competitions</h3><p>Coding contests, case challenges and design battles.</p></div>
+        <div class="opp o3"><h3>🌱 Student Programs</h3><p>Mentorships, scholarships and leadership programs.</p></div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2>Ready to stop missing out?</h2>
+      <a href="#events" class="btn btn-lime">Join CampusConnect ✦</a>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <a href="#home" class="logo logo-light"><span class="logo-dot">✦</span> CampusConnect</a>
+    <p>Connecting students with opportunities.</p>
+    <p class="mail">hello@campusconnect.example</p>
+    <p class="copy">© 2027 CampusConnect. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
